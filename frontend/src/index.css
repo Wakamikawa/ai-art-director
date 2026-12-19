@@ -1,0 +1,180 @@
+@import "tailwindcss";
+
+:root {
+  --brand-light: #0f766e;
+  --brand-dark: #2dd4bf;
+  --accent-color: var(--brand-light);
+
+  --bg-canvas-light: #f6f7f9;
+  --bg-canvas-dark: #0e1318;
+  --bg-surface-light: #ffffff;
+  --bg-surface-dark: #161d24;
+  --bg-elevated-light: #eef2f6;
+  --bg-elevated-dark: #1f2933;
+  --border-light: #d7dee6;
+  --border-dark: #2c3844;
+  --text-main-light: #141b22;
+  --text-main-dark: #e8eef4;
+  --text-muted-light: #526170;
+  --text-muted-dark: #93a4b5;
+
+  --bg-canvas: var(--bg-canvas-light);
+  --bg-surface: var(--bg-surface-light);
+  --bg-elevated: var(--bg-elevated-light);
+  --border-subtle: var(--border-light);
+  --text-main: var(--text-main-light);
+  --text-muted: var(--text-muted-light);
+  --scrollbar-track: #e8edf2;
+  --scrollbar-thumb: #95a4b4;
+
+  @media (prefers-color-scheme: dark) {
+    --accent-color: var(--brand-dark);
+    --bg-canvas: var(--bg-canvas-dark);
+    --bg-surface: var(--bg-surface-dark);
+    --bg-elevated: var(--bg-elevated-dark);
+    --border-subtle: var(--border-dark);
+    --text-main: var(--text-main-dark);
+    --text-muted: var(--text-muted-dark);
+    --scrollbar-track: #141a21;
+    --scrollbar-thumb: #4a5a6a;
+  }
+
+  @supports (color: light-dark(white, black)) {
+    --accent-color: light-dark(var(--brand-light), var(--brand-dark));
+    --bg-canvas: light-dark(var(--bg-canvas-light), var(--bg-canvas-dark));
+    --bg-surface: light-dark(var(--bg-surface-light), var(--bg-surface-dark));
+    --bg-elevated: light-dark(var(--bg-elevated-light), var(--bg-elevated-dark));
+    --border-subtle: light-dark(var(--border-light), var(--border-dark));
+    --text-main: light-dark(var(--text-main-light), var(--text-main-dark));
+    --text-muted: light-dark(var(--text-muted-light), var(--text-muted-dark));
+    --scrollbar-track: light-dark(#e8edf2, #141a21);
+    --scrollbar-thumb: light-dark(#95a4b4, #4a5a6a);
+  }
+
+  color-scheme: light dark;
+  accent-color: var(--accent-color);
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+
+@supports not (scrollbar-color: auto) {
+  * {
+    scrollbar-width: auto;
+  }
+  *::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  *::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-thumb);
+    border-radius: 6px;
+  }
+  *::-webkit-scrollbar-track {
+    background: var(--scrollbar-track);
+  }
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  background-color: var(--bg-canvas);
+  color: var(--text-main);
+  font-family: "Microsoft YaHei UI", "PingFang SC", system-ui, -apple-system, sans-serif;
+}
+
+/* 原生模态 <dialog> 遵循 Modern Web Guidance */
+dialog:modal {
+  overscroll-behavior: contain;
+  background-color: var(--bg-surface);
+  color: var(--text-main);
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  padding: 0;
+  max-width: min(92vw, 960px);
+  max-height: 90vh;
+  box-shadow: 0 24px 64px rgb(0 0 0 / 0.45);
+}
+
+dialog::backdrop {
+  background-color: rgb(6 10 15 / 0.65);
+  backdrop-filter: blur(3px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* 原生 <progress> 自定义样式（严禁合并 webkit 与 moz 伪元素选择器） */
+progress {
+  appearance: none;
+  border: 0 solid;
+  overflow: clip;
+  --progress-bar-radius: 999px;
+  border-radius: var(--progress-bar-radius);
+  background: var(--bg-elevated);
+  height: 8px;
+  container-type: inline-size;
+  --progress-bar-indeterminate-size: 32%;
+  --progress-bar-indeterminate-animation-duration: 1.5s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  progress {
+    --progress-bar-indeterminate-animation-duration: 10s;
+  }
+}
+
+progress:indeterminate {
+  --progress-bar-animation: progress-bar-indeterminate var(--progress-bar-indeterminate-animation-duration) infinite linear;
+}
+
+progress::-webkit-progress-bar {
+  background: transparent;
+}
+
+progress::-webkit-progress-value {
+  background: var(--accent-color);
+  border-radius: var(--progress-bar-radius);
+  transition: inline-size 0.25s;
+  animation: var(--progress-bar-animation, revert-rule);
+}
+
+progress::-moz-progress-bar {
+  background: var(--accent-color);
+  border-radius: var(--progress-bar-radius);
+  transition: inline-size 0.25s;
+  animation: var(--progress-bar-animation, revert-rule);
+}
+
+@keyframes progress-bar-indeterminate {
+  from,
+  to {
+    inline-size: var(--progress-bar-indeterminate-size);
+    margin-right: auto;
+  }
+  from {
+    translate: -100%;
+  }
+  to {
+    translate: 100cqi;
+  }
+}
+
+.card-surface {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+}
+
+.panel-elevated {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+}
+
+.text-muted {
+  color: var(--text-muted);
+}
+
+.drop-active {
+  outline: 2px dashed var(--accent-color);
+  outline-offset: -2px;
+  background-color: color-mix(in srgb, var(--accent-color) 10%, var(--bg-surface));
+}

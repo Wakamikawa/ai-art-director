@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+data/
+dist/
+build/
+*.spec.bak
+.env
+*.log
+.DS_Store
+Thumbs.db
+packaging/*.spec
+*.tsbuildinfo

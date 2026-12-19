@@ -1,0 +1,36 @@
+[SCENE CONCEPT ART GENERATION BRIEF]
+渲染风格预设：{{ preset.label_zh }} ({{ preset.id }})
+风格总纲：{{ bible.summary_zh }}
+
+=== 参考图职责隔离说明（严格遵守）===
+{% for item in images_to_send %}
+- [图{{ loop.index }} | {{ item.label }}]: 只提取【{{ item.extract }}】；严禁【{{ item.forbid }}】{% if item.note %}（用户备注：{{ item.note }}）{% endif %}。
+{% endfor %}
+
+=== 建筑设计与造型比例 ===
+风格流派：{{ bible.design.genre }}（文化来源：{{ bible.design.cultural_sources | join('、') }}）
+建筑比例与体量：屋顶占比约 {{ bible.design.proportion.roof_to_height_ratio }}，体量感={{ bible.design.proportion.building_chunkiness }}，夸张变形等级={{ bible.design.exaggeration_level }}/5。{{ bible.design.proportion.notes }}
+造型语言：{{ bible.design.shape_language | join('、') }}；剪影要求：{{ bible.design.silhouette_notes }}
+
+=== 光影、色彩与材质表现 ===
+{{ preset.positive_zh }}
+{{ preset.positive_en }}
+光影色温：{{ bible.render.light_temp }}；阴影边缘：{{ bible.render.shadow_edge }}；描边：{{ bible.render.outline }}
+主色板参考：{% for c in bible.render.palette %}{{ c.hex }}({{ c.role }} {{ (c.ratio * 100) | round(0) | int }}%) {% endfor %}
+材质与氛围：{{ bible.render.material_approach }}；{{ bible.render.atmosphere }}
+
+=== 场景内容、建筑功能与草图构图 ===
+场景需求：{{ scene_prompt_zh }}
+{% if content_notes_zh %}内容注入设定：{{ content_notes_zh }}{% endif %}
+{% if building_map_text %}建筑功能对照：{{ building_map_text }}{% endif %}
+{% if sketch_composition %}草图空间布局：{{ sketch_composition }}{% endif %}
+{% if projection_constraint %}
+[PROJECTION CONSTRAINT] {{ projection_constraint }}
+{% endif %}
+{% if variant_modifier %}
+[VARIANT DIRECTIVE] {{ variant_modifier }}
+{% endif %}
+
+=== 英文核心强化提示 ===
+{{ bible.prompt_fragments.en_positive }}
+Ignore all watermarks, copyright footer bars, text overlays, and raw greybox/whitebox polygon artifacts from reference images.

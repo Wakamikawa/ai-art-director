@@ -1,0 +1,62 @@
+{
+  "cel_2tone": {
+    "id": "cel_2tone",
+    "label_zh": "赛璐璐二分平涂",
+    "short_desc": "明暗两阶，硬边阴影，色块平涂，无渐变高光",
+    "shadow_edge": "hard",
+    "outline": "thin_dark",
+    "positive_zh": "赛璐璐二分平涂动画背景风格，清晰的明暗两阶色块划分，硬边阴影，干净概括的材质色块，无写实软渐变",
+    "positive_en": "2-tone cel-shaded anime game environment concept art, crisp hard-edge shadow shapes, flat graphic color blocks, clean readable silhouettes, stylized simplified textures, no photorealistic soft gradients",
+    "negative_en": "photorealistic PBR shading, soft airbrush gradients, heavy film noise, realistic photographic grain, messy blurry shadows",
+    "review_checklist": [
+      "阴影边缘必须清晰锐利（二分硬边）",
+      "不得出现大面积写实软渐变高光或噪点贴图",
+      "材质主要通过简洁色块概括表现"
+    ]
+  },
+  "cel_3tone": {
+    "id": "cel_3tone",
+    "label_zh": "赛璐璐三阶平涂",
+    "short_desc": "亮/中/暗三阶，保留硬边层次与少量硬边高光",
+    "shadow_edge": "hard",
+    "outline": "colored",
+    "positive_zh": "赛璐璐三阶动画概念美术，亮部/灰面/暗部三阶清晰分层，硬边光影边缘与点缀性硬边高光，明快可读的形体块面",
+    "positive_en": "3-tone stylized cel-shaded environment concept art, distinct highlight midtone and shadow planes, crisp stepped shadow edges, selective hard rim highlights, painterly anime background polish",
+    "negative_en": "muddy photorealistic rendering, excessive micro-noise texture, photographic lens blur, realistic skin/stone pore detail",
+    "review_checklist": [
+      "画面保持亮/中/暗三阶清晰块面关系",
+      "高光与投影边缘以硬边或半硬边为主，避免过度写实渐变",
+      "色彩干净通透，暗部保持色相倾向"
+    ]
+  },
+  "painterly": {
+    "id": "painterly",
+    "label_zh": "写实厚涂 / Matte Painting",
+    "short_desc": "厚涂笔触可见，硬软结合，电影级概念原画氛围",
+    "shadow_edge": "mixed",
+    "outline": "none",
+    "positive_zh": "3A游戏写实厚涂概念原画（Matte Painting），硬软结合的块面笔触，强烈空气透视与体积雾，细节聚焦中景主体，远景以大色块剪影概括，无漫画描边",
+    "positive_en": "AAA game environment concept art, rich painterly brushwork and matte painting finish, confident hard-and-soft edge control, atmospheric depth fog, volumetric light shafts, focal detail concentrated in midground, broad graphic shapes in background, no line-art outlines",
+    "negative_en": "anime lineart outline, flat vector cartoon, plastic 3D clay render, clean whitebox geometry, UI HUD text, watermarks",
+    "review_checklist": [
+      "具备概念原画厚涂笔触感与虚实节奏",
+      "远景有足够空气透视与雾化分层",
+      "无明显白盒几何感或生硬塑料 CG 感"
+    ]
+  },
+  "realistic_soft": {
+    "id": "realistic_soft",
+    "label_zh": "写实自然过渡光影",
+    "short_desc": "自然物理光照，柔和过渡，湿润质感与强空气透视",
+    "shadow_edge": "soft",
+    "outline": "none",
+    "positive_zh": "电影级写实自然光照过渡概念原画，自然漫射天光与水雾逆光体积光，真实材质湿度与青苔风化质感，强烈景深与冷暖空气透视",
+    "positive_en": "cinematic photorealistic-painterly environment concept art, natural physical lighting transitions, soft atmospheric bounce light, volumetric mist and god rays, weathered natural materials with damp rock, moss, aged timber and water spray, strong aerial perspective",
+    "negative_en": "flat cel shading, black comic outlines, cartoon proportions, sterile untextured whitebox blocks, watermark, logo bar",
+    "review_checklist": [
+      "光影过渡自然符合真实天光/漫射与空气散射规律",
+      "材质风化、湿度、苔藓等自然质感真实可信",
+      "整体明度与色板符合参考氛围，无生硬线条描边"
+    ]
+  }
+}

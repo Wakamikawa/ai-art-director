@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" font-family="Microsoft YaHei, PingFang SC, sans-serif">
+  <rect width="1280" height="760" fill="#FFFFFF"/>
+  <text x="40" y="44" font-size="26" font-weight="bold" fill="#212121">草图色块语义约定 · 示例（俯视关卡图）</text>
+
+  <!-- ===== 地图区域 ===== -->
+  <g transform="translate(40,70)">
+    <!-- 草地底色 -->
+    <rect width="820" height="650" fill="#9CCC65" stroke="#212121" stroke-width="2"/>
+
+    <!-- 山石（灰）与高地/崖（棕） -->
+    <path d="M0,0 L820,0 L820,70 C700,120 610,60 520,110 C430,150 330,80 240,120 C150,150 70,100 0,130 Z" fill="#8D6E63"/>
+    <path d="M60,20 L130,95 L10,95 Z M150,10 L240,100 L90,100 Z M560,15 L640,90 L500,90 Z M650,5 L760,80 L610,80 Z" fill="#757575" stroke="#212121" stroke-width="1.5"/>
+    <ellipse cx="700" cy="560" rx="40" ry="26" fill="#757575" stroke="#212121" stroke-width="1.5"/>
+    <ellipse cx="745" cy="590" rx="22" ry="15" fill="#757575" stroke="#212121" stroke-width="1.5"/>
+
+    <!-- 水体（蓝）：瀑布入河 + 湖 -->
+    <path d="M400,100 C380,200 300,250 280,340 C260,430 330,500 300,650 L360,650 C390,500 320,430 340,345 C360,260 440,200 450,100 Z" fill="#1E88E5"/>
+    <ellipse cx="160" cy="470" rx="110" ry="70" fill="#1E88E5"/>
+    <path d="M230,440 C260,420 280,400 290,380" stroke="#1E88E5" stroke-width="22" fill="none"/>
+
+    <!-- 道路（黄） -->
+    <path d="M820,420 C700,410 600,380 520,360 C450,345 380,350 300,360 C240,368 200,330 190,260" stroke="#FDD835" stroke-width="26" fill="none" stroke-linecap="round"/>
+    <path d="M560,370 C570,450 560,540 600,650" stroke="#FDD835" stroke-width="20" fill="none" stroke-linecap="round"/>
+    <!-- 桥（建筑红色细条） -->
+    <rect x="290" y="346" width="70" height="26" fill="#E53935" stroke="#212121" stroke-width="1.5"/>
+
+    <!-- 密林（深绿） -->
+    <path d="M600,140 C660,120 760,150 790,210 C810,270 740,300 680,290 C620,280 570,220 600,140 Z" fill="#2E7D32"/>
+    <path d="M20,160 C80,140 150,170 150,230 C150,290 70,300 30,280 C0,260 -5,190 20,160 Z" fill="#2E7D32"/>
+    <path d="M640,470 C690,450 760,470 770,510 C730,530 660,530 640,470 Z" fill="#2E7D32"/>
+
+    <!-- 建筑（红） + 编号 -->
+    <g stroke="#212121" stroke-width="1.5" fill="#E53935">
+      <rect x="470" y="230" width="90" height="70"/>
+      <rect x="610" y="320" width="50" height="40"/>
+      <rect x="680" y="330" width="45" height="38"/>
+      <rect x="620" y="430" width="48" height="40"/>
+      <rect x="430" y="400" width="55" height="45"/>
+      <rect x="140" y="230" width="60" height="50"/>
+    </g>
+    <g font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">
+      <text x="515" y="273">1</text>
+      <text x="635" y="348">2</text>
+      <text x="702" y="357">2</text>
+      <text x="644" y="458">3</text>
+      <text x="457" y="430">4</text>
+      <text x="170" y="263">5</text>
+    </g>
+
+    <!-- 视觉焦点（紫色星） -->
+    <polygon points="515,190 523,210 545,210 527,223 534,244 515,231 496,244 503,223 485,210 507,210" fill="#8E24AA" stroke="#212121" stroke-width="1.5"/>
+
+    <!-- 镜头（黑色箭头 + 视锥） -->
+    <path d="M760,640 L470,280 M760,640 L640,250" stroke="#212121" stroke-width="1.5" stroke-dasharray="8,6" fill="none"/>
+    <circle cx="760" cy="640" r="14" fill="#212121"/>
+    <path d="M760,640 L700,566" stroke="#212121" stroke-width="5"/>
+    <polygon points="692,556 712,566 700,580" fill="#212121"/>
+    <text x="700" y="625" font-size="16" fill="#212121">镜头 C1 · 高度≈20m</text>
+
+    <!-- 指北针 -->
+    <g transform="translate(780,130)">
+      <polygon points="0,-24 8,8 0,2 -8,8" fill="#212121"/>
+      <text x="0" y="28" font-size="14" text-anchor="middle" fill="#212121">N</text>
+    </g>
+  </g>
+
+  <!-- ===== 图例 ===== -->
+  <g transform="translate(895,70)">
+    <rect width="350" height="650" fill="#FAFAFA" stroke="#BDBDBD"/>
+    <text x="20" y="36" font-size="20" font-weight="bold" fill="#212121">图例（请用纯色填涂）</text>
+
+    <g font-size="16" fill="#212121">
+      <rect x="20" y="60" width="44" height="28" fill="#E53935" stroke="#212121"/>
+      <text x="76" y="80">建筑 / 桥 · #E53935</text>
+
+      <rect x="20" y="104" width="44" height="28" fill="#2E7D32" stroke="#212121"/>
+      <text x="76" y="124">密林 · #2E7D32</text>
+
+      <rect x="20" y="148" width="44" height="28" fill="#9CCC65" stroke="#212121"/>
+      <text x="76" y="168">草地 / 开阔地 · #9CCC65</text>
+
+      <rect x="20" y="192" width="44" height="28" fill="#1E88E5" stroke="#212121"/>
+      <text x="76" y="212">水体 · #1E88E5</text>
+
+      <rect x="20" y="236" width="44" height="28" fill="#757575" stroke="#212121"/>
+      <text x="76" y="256">山石 / 岩体 · #757575</text>
+
+      <rect x="20" y="280" width="44" height="28" fill="#8D6E63" stroke="#212121"/>
+      <text x="76" y="300">高地 / 崖壁 · #8D6E63</text>
+
+      <rect x="20" y="324" width="44" height="28" fill="#FDD835" stroke="#212121"/>
+      <text x="76" y="344">道路 · #FDD835</text>
+
+      <polygon points="42,370 48,384 62,384 51,393 55,407 42,398 29,407 33,393 22,384 36,384" fill="#8E24AA" stroke="#212121"/>
+      <text x="76" y="394">视觉焦点 · #8E24AA</text>
+
+      <circle cx="30" cy="434" r="8" fill="#212121"/>
+      <path d="M30,434 L58,434" stroke="#212121" stroke-width="4"/>
+      <polygon points="58,427 68,434 58,441" fill="#212121"/>
+      <text x="76" y="440">镜头位置 + 朝向（黑）</text>
+    </g>
+
+    <line x1="20" y1="466" x2="330" y2="466" stroke="#BDBDBD"/>
+    <text x="20" y="494" font-size="17" font-weight="bold" fill="#212121">建筑编号（写在 brief 中）</text>
+    <g font-size="15" fill="#424242">
+      <text x="20" y="522">1 = 主祠堂（视觉焦点）</text>
+      <text x="20" y="546">2 = 民居 ×2 · 3 = 茶铺</text>
+      <text x="20" y="570">4 = 渡口仓库 · 5 = 湖边亭</text>
+    </g>
+    <text x="20" y="606" font-size="13" fill="#757575">黑色细线可用于轮廓/标注，其余颜色</text>
+    <text x="20" y="626" font-size="13" fill="#757575">尽量不要混用，以便程序自动识别。</text>
+  </g>
+</svg>

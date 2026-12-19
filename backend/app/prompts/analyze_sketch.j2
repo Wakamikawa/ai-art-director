@@ -1,0 +1,21 @@
+你是资深游戏关卡主美。请解析这张场景草图并严格输出 JSON 构图说明。
+
+草图类型：{{ sketch_type }}
+是否采用色块语义约定：{{ uses_color_legend }}
+建筑编号含义表：{{ building_map_json }}
+程序色块识别结果（如有）：{{ color_legend_json }}
+场景补充说明：{{ scene_notes }}
+
+{% if sketch_type == "axonometric" %}
+【强约束】该草图为轴测图（axonometric），构图说明必须强调：严格保持等轴/轴测平行投影，无透视消失点，平行线保持平行。
+{% elif sketch_type == "topdown" %}
+【转译要求】该草图为俯视关卡平面图，请将平面方位、建筑编号、高差与镜头方向转译为立体透视/鸟瞰构图描述（前/中/远景层次清晰）。
+{% endif %}
+
+请输出 JSON：
+- composition_zh: 完整中文空间构图说明
+- foreground: 前景元素与压框关系
+- midground: 中景主体建筑、动线与地形
+- background: 远景地标与空气透视
+- focal_point: 核心视觉焦点
+- camera_suggestion: 镜头高度、俯仰角与焦段建议

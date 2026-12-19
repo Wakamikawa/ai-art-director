@@ -1,0 +1,123 @@
+[
+  {
+    "id": "preset_cel_eastern_village",
+    "name": "基准预设 · 赛璐璐东方水乡",
+    "bible": {
+      "version": 1,
+      "summary_zh": "明快清新的赛璐璐二分平涂东方水乡聚落，大占比微翘屋顶与沿河带状布局，暖光冷影。",
+      "design": {
+        "genre": "东方幻想风格化",
+        "cultural_sources": ["宋式民居", "江南水乡"],
+        "proportion": {
+          "roof_to_height_ratio": 0.45,
+          "building_chunkiness": "偏粗壮",
+          "notes": "屋顶宽厚微翘，门窗尺寸适度放大，台基简洁扎实"
+        },
+        "exaggeration_level": 3,
+        "shape_language": ["圆润稳重", "下沉重心", "微翘屋檐"],
+        "silhouette_notes": "剪影清晰，屋脊与翘角形成鲜明天际线",
+        "must_have": ["青瓦坡屋顶", "木构挑檐", "石拱桥"],
+        "avoid": ["现代电线杆", "写实繁琐砖缝"]
+      },
+      "render": {
+        "preset": "cel_2tone",
+        "shadow_edge": "hard",
+        "outline": "thin_dark",
+        "palette": [
+          {"hex": "#E8C07D", "role": "主光暖木/受光面", "ratio": 0.24},
+          {"hex": "#4E7A66", "role": "竹林与植被中景", "ratio": 0.22},
+          {"hex": "#5E86A6", "role": "天空与水体反射", "ratio": 0.20},
+          {"hex": "#3B4A5E", "role": "冷色调二分暗部", "ratio": 0.18},
+          {"hex": "#D96B43", "role": "灯笼与点缀暖色", "ratio": 0.16}
+        ],
+        "light_temp": "暖光冷影",
+        "saturation": "中高",
+        "value_range": "中明度为主，暗部透亮不压死",
+        "material_approach": "简洁色块暗示瓦片、木材与水面，不画碎纹理",
+        "atmosphere": "清爽晴空，远景蓝青色薄雾拉出层次",
+        "must_have": ["清晰二分阴影", "通透冷色投影"],
+        "avoid": ["写实渐变高光", "噪点纹理", "脏灰暗部"]
+      },
+      "content": {
+        "elements": [
+          {"name": "主祠堂", "category": "建筑", "function": "视觉焦点与村落核心", "priority": "high"},
+          {"name": "石拱桥", "category": "建筑", "function": "跨河主通道", "priority": "high"},
+          {"name": "民居与茶铺", "category": "建筑", "function": "沿河生活聚落", "priority": "medium"},
+          {"name": "竹林与樟树", "category": "植被", "function": "背景衬托与遮蔽", "priority": "medium"}
+        ],
+        "building_functions": ["祠堂", "民居", "茶铺", "渡口仓库", "湖边亭"],
+        "vegetation": {"species": ["毛竹", "古樟树", "河岸草坡"], "density": "中", "distribution": "背山成片、沿水点缀"},
+        "rocks_terrain": "圆润青石驳岸与柔和层叠远山",
+        "water": {"forms": ["穿村溪流", "浅水小湖"], "notes": "清澈见底，带简化动画水波纹"},
+        "layout_patterns": ["沿河带状聚落", "主祠堂居于视觉焦点", "道路经石桥串联两岸"]
+      },
+      "prompt_fragments": {
+        "en_positive": "stylized eastern fantasy riverside village concept art, 2-tone cel shading, crisp hard shadow edges, warm sunlight with cool blue-slate shadows, generous pitched tiled roofs, stone arch bridge, lush bamboo groves, clean graphic shapes",
+        "zh_positive": "东方幻想水乡聚落概念图，赛璐璐二分平涂，暖光冷影，清晰硬边阴影，宽厚青瓦屋顶，沿河石拱桥与竹林",
+        "negative": "photorealistic, 3D plastic render, soft airbrush gradients, messy micro texture noise, modern elements, watermark"
+      },
+      "reference_picks": {"design": [], "render": [], "content": []},
+      "user_overrides": {}
+    }
+  },
+  {
+    "id": "preset_realistic_fantasy_castle",
+    "name": "基准预设 · 写实奇幻悬崖城郭",
+    "bible": {
+      "version": 1,
+      "summary_zh": "阴郁写实厚涂风格的悬崖奇幻城郭，自然冷漫射光与破云体积光，湿润岩壁与古旧石木建筑垂直堆叠。",
+      "design": {
+        "genre": "黑暗奇幻写实",
+        "cultural_sources": ["中世纪山地要塞", "哥特石砌堡垒"],
+        "proportion": {
+          "roof_to_height_ratio": 0.35,
+          "building_chunkiness": "厚重险峻",
+          "notes": "单体比例写实，夸张体现在依崖垂直堆叠与悬挑巨构"
+        },
+        "exaggeration_level": 1,
+        "shape_language": ["冷峻陡峭", "垂直纵深", "巨构压迫感"],
+        "silhouette_notes": "高耸塔楼、断桥与峭壁形成强烈纵深剪影",
+        "must_have": ["石砌高基座", "跨谷石桥", "风化箭楼"],
+        "avoid": ["卡通圆润变形", "艳丽塑料配色"]
+      },
+      "render": {
+        "preset": "realistic_soft",
+        "shadow_edge": "soft",
+        "outline": "none",
+        "palette": [
+          {"hex": "#243038", "role": "湿润暗岩前景", "ratio": 0.30},
+          {"hex": "#4B5D63", "role": "冷灰山雾中景", "ratio": 0.28},
+          {"hex": "#8EA1A6", "role": "水雾逆光亮区", "ratio": 0.22},
+          {"hex": "#4A593E", "role": "潮湿苔藓暗绿", "ratio": 0.12},
+          {"hex": "#C97D3D", "role": "火盆琥珀暖光点缀", "ratio": 0.08}
+        ],
+        "light_temp": "冷天光漫射配局部暖火光",
+        "saturation": "低饱和为主，高饱和仅用于光源点缀",
+        "value_range": "中暗调压前景，中景逆光雾面提亮",
+        "material_approach": "写实厚涂质感，湿石、苔藓与风化木材自然过渡",
+        "atmosphere": "厚重山岚与瀑布水汽，强空气透视",
+        "must_have": ["宽银幕压框前景", "破云体积光", "小人物比例尺"],
+        "avoid": ["赛璐璐黑描边", "高饱和荧光色", "无纹理灰模感"]
+      },
+      "content": {
+        "elements": [
+          {"name": "山巅主堡", "category": "建筑", "function": "地标终局目标", "priority": "high"},
+          {"name": "跨谷石桥", "category": "建筑", "function": "险峻咽喉通路", "priority": "high"},
+          {"name": "绝壁栈道", "category": "建筑", "function": "垂直绕行路径", "priority": "medium"}
+        ],
+        "building_functions": ["山门哨卡", "演武中庭", "跨谷断桥", "山巅主堡"],
+        "vegetation": {"species": ["悬崖枯松", "湿苔藓", "荒草"], "density": "低到中", "distribution": "岩缝与古墙角落"},
+        "rocks_terrain": "湿滑分层玄武岩峭壁与深渊峡谷",
+        "water": {"forms": ["悬崖瀑布", "谷底激流"], "notes": "水雾弥漫，增强逆光层次"},
+        "layout_patterns": ["多平台垂直攀升", "强纵深引导视线直指山巅地标"]
+      },
+      "prompt_fragments": {
+        "en_positive": "AAA dark fantasy cliffside fortress environment concept art, cinematic matte painting, overcast volumetric fog, cold slate blue-green palette with subtle warm torchlight accents, wet basalt cliffs, mossy weathered stone and timber, epic vertical scale",
+        "zh_positive": "3A黑暗奇幻悬崖要塞概念原画，电影级写实厚涂，低饱和冷青灰雾气配微弱火盆暖光，湿润玄武岩峭壁与垂直堆叠古堡",
+        "negative": "anime cel shading, outlines, bright cartoon colors, untextured 3D whitebox, watermark, logo footer"
+      },
+      "reference_picks": {"design": [], "render": [], "content": []},
+      "user_overrides": {}
+    }
+  }
+]
